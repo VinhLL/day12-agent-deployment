@@ -1,0 +1,41 @@
+# ── Secrets ──────────────────────────────────────────────
+.env
+.env.local
+.env.production
+.env.*
+!.env.example
+
+# ── Python ──────────────────────────��────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# ── Virtual environments ──────────────────────────────────
+venv/
+env/
+.venv/
+
+# ── IDE ──────────────────────────────��────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── OS ────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Docker volumes (local dev) ─────────────────────��──────
+data/
+volumes/
+
+# Local runtime artifacts
+06-lab-complete/localhostrun.out.log
+06-lab-complete/localhostrun.err.log
+06-lab-complete/screenshots/
